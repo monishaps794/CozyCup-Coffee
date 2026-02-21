@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f1ee;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #6f4e37;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px;
+}
+
+.btn {
+  background: #6f4e37;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+.menu, .about, .contact {
+  padding: 40px;
+}
+
+.menu-item {
+  background: white;
+  margin: 10px 0;
+  padding: 15px;
+}
+
+form input, form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: #6f4e37;
+  color: white;
+  padding: 10px;
+  border: none;
+}
